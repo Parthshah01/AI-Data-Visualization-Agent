@@ -88,11 +88,6 @@ python -m streamlit run ai_data_visualisation_agent.py
 
 ---
 
-# 📸 Application Preview
-
-Add screenshots of your dashboard here.
-
----
 
 # 💡 Example Use Cases
 
